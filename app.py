@@ -6,7 +6,7 @@ app = Flask(__name__)
 def home():
     return """
     <h1>Welcome to DevOps</h1>
-    <h2>Version 1</h2>
+    <h2>Version 2</h2>
     """
 
 if __name__ == "__main__":
